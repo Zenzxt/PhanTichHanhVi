@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoShop - Cửa hàng xe máy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/giohang.css">
+    <script src="../js/script.js" defer></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..."
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+  <header>
+    <div class="topbar">
+        <div class="logo">
+            <img src="../images/logo.png" alt="MotoShop Logo">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="header-icons">
+          <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+          <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Trang Chủ</a></li>
+            <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                <div class="dropdown-content">
+                    <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                    <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                    <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                    <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                </div>
+            </li>
+            <li><a href="../html/sukien.html">Sự Kiện</a></li>
+            <li><a href="../html/tintuc.html">Tin Tức</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <div class="cart-wrapper">
+            <h2>Giỏ hàng của bạn</h2>
+            <div class="cart-container">
+                <div class="cart-header">
+                  <div>Thông Tin Sản Phẩm</div>
+                  <div>Đơn Giá</div>
+                  <div>Số Lượng</div>
+                  <div>Thành Tiền</div>
+                </div>
+                <div id="cart-list"></div>
+              </div>
+            <div class="cart-total">
+              <span class="total-label">Tổng cộng:</span>
+              <span class="total-value" id="grand-total">0 VNĐ</span>
+            </div>
+            <div style="text-align: right; margin-top: 16px;">
+                <a href="thanhtoan.html">
+                  <button class="checkout-btn">Thanh Toán</button>
+                </a>
+              </div>
+        </div>
+    </main>
+    <!-- Footer Component -->
+    <footer class="footer-container">
+      <div class="footer-toggle" id="footerToggle">
+        <span class="arrow-icon">︿</span>
+      </div>
+    
+      <div class="footer-expanded" id="footerExpanded">
+          <div class="footer-content">
+            <div class="footer-logo-section">
+              <img src="../images/logo.png" alt="Honda Logo" class="footer-logo" />
+              <div class="footer-info">
+                <p><strong>Công ty Honda Việt Nam</strong></p>
+                <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+                <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+                <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+                <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+                <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+                <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+                <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+                <div class="footer-support-img">
+                  <img src="../images/bocongthuong.webp" alt="Bộ Công Thương">
+              </div>
+              </div>
+            </div>
+      
+            <div class="footer-links">
+              <div class="link-group">
+              <h4>Xe máy</h4>
+              <ul>
+                  <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                  <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                  <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                  <li><a href="../html/sukien.html">Sự kiện</a></li>
+                  <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                  <li><a href="../html/tintuc.html">Tin tức</a></li>
+              </ul>
+              </div>
+              <div class="link-group">
+                  <h4>Hỗ trợ thanh toán</h4>
+                  <div class="payment-icons">
+                      <img src="../images/mastercard.png" alt="MasterCard">
+                      <img src="../images/zalopay.png" alt="ZaloPay">
+                      <img src="../images/vnpay.png" alt="VNPay">
+                      <img src="../images/momo.png" alt="Momo">
+                      <img src="../images/napas.png" alt="Napas">
+                  </div>
+              </div>
+            </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <span>© 2025. Copyright by Honda VietNam</span>
+      </div>
+  </footer>
+  <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button> <!-- ▲ -->
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const cartList = document.getElementById("cart-list");
+      const grandTotal = document.getElementById("grand-total");
+    
+      let total = 0;
+      cartList.innerHTML = "";
+    
+      cart.forEach((item, index) => {
+        const unitPrice = Number(item.unitPrice.toString().replace(/[^\d]/g, ''));
+        const quantity = Number(item.quantity);
+        const itemTotal = unitPrice * quantity;
+        total += itemTotal;
+    
+        const itemHTML = `
+          <div class="cart-item" data-index="${index}">
+            <div class="item-info">
+              <img src="${item.image}" alt="${item.name}">
+              <div class="item-desc">
+                <span class="item-name">${item.name}</span>
+                <span class="item-version">${item.version} - ${item.color}</span>
+                <button class="remove-btn" onclick="removeItem(${index})"><i class="fas fa-trash"></i></button>
+              </div>
+            </div>
+            <div class="item-price">${unitPrice.toLocaleString()} VNĐ</div>
+            <div class="item-quantity">
+              <button onclick="changeQuantity(${index}, -1)">−</button>
+              <span>${quantity}</span>
+              <button onclick="changeQuantity(${index}, 1)">+</button>
+            </div>
+            <div class="item-subtotal">${itemTotal.toLocaleString()} VNĐ</div>
+          </div>
+        `;
+        cartList.innerHTML += itemHTML;
+      });
+    
+      grandTotal.innerText = total.toLocaleString() + " VNĐ";
+    });
+    
+    function changeQuantity(index, delta) {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart[index].quantity += delta;
+      if (cart[index].quantity < 1) cart[index].quantity = 1;
+      localStorage.setItem("cart", JSON.stringify(cart));
+      location.reload();
+    }
+    
+    function removeItem(index) {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      location.reload();
+    }
+
+    // Scroll to top button
+    const scrollBtn = document.getElementById("scrollToTopBtn");
+      if (scrollBtn) {
+        scrollBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+  
+    // Footer toggle
+    const footerToggle = document.getElementById('footerToggle');
+    const footerExpanded = document.getElementById('footerExpanded');
+
+    footerToggle.addEventListener('click', () => {
+      footerExpanded.classList.toggle('show');
+    footerWrapper.classList.toggle('expanded');
+
+    // Thay đổi icon mũi tên
+    const arrowIcon = footerToggle.querySelector('.arrow-icon');
+    if (footerExpanded.classList.contains('show')) {
+      arrowIcon.textContent = '﹀';
+    } else {
+      arrowIcon.textContent = '︿';
+    }
+  });
+
+    const updateCartCount = () => {
+    const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+    const countElement = document.getElementById('cart-count');
+
+    if (countElement) {
+      if (totalQuantity > 0) {
+        countElement.textContent = totalQuantity;
+        countElement.style.display = 'inline-block';
+      } else {
+        countElement.style.display = 'none';
+      }
+    }
+  };
+
+  updateCartCount();
+    </script>  
+  </body>
+</html>

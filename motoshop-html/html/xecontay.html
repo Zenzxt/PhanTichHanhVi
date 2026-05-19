@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+    <html lang="vi">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoShop - Cửa hàng xe máy</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+        />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/xemay.css" />
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <div class="logo">
+                <img src="../images/logo.png" alt="MotoShop Logo">
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+                <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Trang Chủ</a></li>
+                <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                    <div class="dropdown-content">
+                        <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                        <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                        <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                        <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                    </div>
+                </li>
+                <li><a href="../html/sukien.html">Sự Kiện</a></li>
+                <li><a href="../html/tintuc.html">Tin Tức</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <div class="slider">
+            <img src="../images/banner_1.webp" class="slide" alt="Image 1">
+            <img src="../images/banner_2.webp" class="slide" alt="Image 2">
+            <img src="../images/banner4.jpg" class="slide" alt="Image 3">
+            <img src="../images/banner5.jpg" class="slide" alt="Image 4">
+            <img src="../images/banner6.jpg" class="slide" alt="Image 5">
+            <img src="../images/banner7.jpg" class="slide" alt="Image 5">
+            <button class="prev">&lt;</button>
+            <button class="next">&gt;</button>
+        </div>
+    </div>
+
+    <main class="product-main">
+        <!-- Thanh chọn loại xe -->
+        <section class="product-filters">
+            <a href="../html/xemay.html" class="filter-btn">Xe Tay Ga</a>
+            <a href="../html/xeso.html" class="filter-btn">Xe Số</a>
+            <a href="../html/xecontay.html" class="filter-btn active">Xe Côn Tay</a>
+        </section>
+    
+        <!-- Tìm kiếm + bảng giá + so sánh -->
+        <section class="product-tools">
+            <div class="product-search">
+                <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+                <button class="filter-btn" title="Lọc sản phẩm">
+                    <i class="fas fa-filter"></i>
+                </button>
+            </div>
+            <div class="product-space"></div>
+            <div class="product-side">
+                <div class="product-price-list">
+                    <h3>BẢNG GIÁ SẢN PHẨM</h3>
+                    <ul id="priceList"></ul>
+                </div>
+                <div class="product-compare">
+                    <h3>SO SÁNH SẢN PHẨM</h3>
+                    <ul id="compareList"></ul>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Danh sách sản phẩm -->
+        <section class="xemay-product-list">
+          <div id="xemay-product-container" class="xemay-product-container"></div>
+        </section>
+    </main>       
+    <!-- Footer Component -->
+    <footer class="footer-container">
+        <div class="footer-toggle" id="footerToggle">
+          <span class="arrow-icon">︿</span>
+        </div>
+      
+        <div class="footer-expanded" id="footerExpanded">
+            <div class="footer-content">
+              <div class="footer-logo-section">
+                <img src="../images/logo.png" alt="Honda Logo" class="footer-logo" />
+                <div class="footer-info">
+                  <p><strong>Công ty Honda Việt Nam</strong></p>
+                  <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+                  <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+                  <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+                  <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+                  <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+                  <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+                  <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+                  <div class="footer-support-img">
+                    <img src="../images/bocongthuong.webp" alt="Bộ Công Thương">
+                </div>
+                </div>
+              </div>
+        
+              <div class="footer-links">
+                <div class="link-group">
+                <h4>Xe máy</h4>
+                <ul>
+                    <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                    <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                    <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                    <li><a href="../html/sukien.html">Sự kiện</a></li>
+                    <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                    <li><a href="../html/tintuc.html">Tin tức</a></li>
+                </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Hỗ trợ thanh toán</h4>
+                    <div class="payment-icons">
+                        <img src="../images/mastercard.png" alt="MasterCard">
+                        <img src="../images/zalopay.png" alt="ZaloPay">
+                        <img src="../images/vnpay.png" alt="VNPay">
+                        <img src="../images/momo.png" alt="Momo">
+                        <img src="../images/napas.png" alt="Napas">
+                    </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+          <a href="#">Terms and Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+          <span>© 2025. Copyright by Honda VietNam</span>
+        </div>
+    </footer>
+    <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button> <!-- ▲ -->
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    const productData = [
+        { img: "../images/winnerx-thethao.jpg", name: "WINNER X 2024", category: "xe-con", price: 46160000, link: "../xecontay/winnerx.html" },
+        { img: "../images/cb350.png", name: "CB350 H'ness", category: "xe-con", price: 129990000, link: "../xecontay/cb350.html"  },
+        { img: "../images/cb500.png", name: "CB500 Hornet", category: "xe-con", price: 184990000, link: "../xecontay/cb500.html" },
+        { img: "../images/cb650r.png", name: "CB650R 2024", category: "xe-con", price: 256990000, link: "../xecontay/cb650r.html" },
+        { img: "../images/cb1000.png", name: "CB1000 Hornet", category: "xe-con", price: 339900000, link: "../xecontay/cb1000.html" },
+        { img: "../images/cb1000r.jpg", name: "CB1000R 2023", category: "xe-con", price: 510500000, link: "../xecontay/cb1000r.html" },
+        { img: "../images/cbr150r.png", name: "CBR150R", category: "xe-con", price: 72290000, link: "../xecontay/cbr150r.html" },
+        { img: "../images/cbr500r.png", name: "CBR500R 2024", category: "xe-con", price: 192990000, link: "../xecontay/cbr500r.html" },
+        { img: "../images/cbr650r.png", name: "CBR650R 2024", category: "xe-con", price: 264990000, link: "../xecontay/cbr650r.html" },
+        { img: "../images/cbr1000rr-r.png", name: "CBR1000RR-R Fireblade SP 2024", category: "xe-con", price: 1051000000, link: "../xecontay/cbr1000rr.html" },
+        { img: "../images/rebel500.png", name: "REBEL 500 2025", category: "xe-con", price: 181300000, link: "../xecontay/rebel500.html" },
+        { img: "../images/rebel1100.png", name: "REBEL 1100 2023", category: "xe-con", price: 449500000, link: "../xecontay/rebel1100.html" },
+        { img: "../images/goldwing2024.png", name: "Gold Wing 2024", category: "xe-con", price: 1231500000, link: "../xecontay/goldwing.html" },
+        ];
+  
+        const productContainer = document.getElementById("xemay-product-container");
+        const loadMoreBtn = document.getElementById("load-more-btn");
+        const searchInput = document.getElementById("searchInput");
+        const compareList = document.getElementById("compareList");
+        const compareSection = document.querySelector(".product-compare");
+        const clearCompareBtn = document.createElement("button");
+        clearCompareBtn.textContent = "Xóa danh sách";
+        compareSection.appendChild(clearCompareBtn);
+  
+        let currentProductIndex = 0;
+  
+        function renderProducts(data = productData) {
+        productContainer.innerHTML = "";
+        data.forEach(product => {
+        const productDiv = document.createElement("div");
+        productDiv.classList.add("xemay-product", "show");
+        productDiv.innerHTML = `
+        <a href="${product.link}" class="product-link">
+          <img src="${product.img}" alt="${product.name}">
+          <p>${product.name}</p>
+          <div class="price">
+            <span>Giá từ:</span> <span class="money">${product.price.toLocaleString()} VNĐ</span>
+          </div>
+        </a>
+      `;
+            productContainer.appendChild(productDiv);
+        });
+        }
+  
+        // Hiển thị mặc định sản phẩm xe côn tay khi tải trang
+        renderProducts();
+    
+        // Tìm kiếm theo tên
+        searchInput.addEventListener("input", () => {
+            const keyword = searchInput.value.toLowerCase();
+            const filtered = productData.filter(p => p.name.toLowerCase().includes(keyword));
+            renderProducts(filtered);
+        });
+    
+        // So sánh sản phẩm
+        let compareItems = [];
+        function addToCompare(product) {
+            if (compareItems.find(p => p.name === product.name)) return;
+            compareItems.push(product);
+            updateCompareList();
+        }
+    
+        function updateCompareList() {
+            compareList.innerHTML = "";
+            compareItems.forEach(p => {
+            const item = document.createElement("div");
+            item.classList.add("compare-item");
+            item.innerHTML = `
+                <img src="${p.img}" alt="${p.name}">
+                <p>${p.name}</p>
+                <p>${p.price.toLocaleString()} VNĐ</p>
+            `;
+            compareList.appendChild(item);
+            });
+            compareSection.style.display = compareItems.length > 0 ? "block" : "none";
+        }
+    
+        clearCompareBtn.addEventListener("click", () => {
+            compareItems = [];
+            updateCompareList();
+        });
+    
+        // Scroll to top button
+        const scrollBtn = document.getElementById("scrollToTopBtn");
+        if (scrollBtn) {
+            scrollBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        }
+    
+        // Footer toggle
+        const footerToggle = document.getElementById("footerToggle");
+        const footerExpanded = document.getElementById("footerExpanded");
+        if (footerToggle && footerExpanded) {
+            footerToggle.addEventListener("click", () => {
+            footerExpanded.classList.toggle("show");
+            });
+        }
+
+        // Xử lý đổi nút active khi click
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+        });
+        });
+        const updateCartCount = () => {
+        const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+        const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+        const countElement = document.getElementById('cart-count');
+
+        if (countElement) {
+            if (totalQuantity > 0) {
+                countElement.textContent = totalQuantity;
+                countElement.style.display = 'inline-block';
+            } else {
+                countElement.style.display = 'none';
+                }
+            }
+            };
+            updateCartCount();
+        });
+    </script>  
+  </body>
+</html>

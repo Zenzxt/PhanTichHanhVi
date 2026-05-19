@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+    <html lang="vi">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoShop - Cửa hàng xe máy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+        />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/sukien.css" />
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+        <div class="logo">
+            <img src="../images/logo.png" alt="MotoShop Logo">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="header-icons">
+          <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+          <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Trang Chủ</a></li>
+            <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                <div class="dropdown-content">
+                    <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                    <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                    <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                    <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                </div>
+            </li>
+            <li><a href="../html/sukien.html">Sự Kiện</a></li>
+            <li><a href="../html/tintuc.html">Tin Tức</a></li>
+        </ul>
+    </nav>
+</header>
+    
+    <section class="fullwidth-banner">
+        <div class="event-banner" id="event-banner">
+          <div class="banner-image">
+            <img id="banner-img" src="../images/tintucct1.png" alt="Sự kiện">
+          </div>
+          <div class="banner-content">
+            <p class="banner-date event-date" id="event-date">04/04/2025</p>
+            <p class="event-text" id="event-text">
+                Honda Việt Nam giới thiệu sản phẩm mới - Green in Motion Ra mắt Honda HR-V mới lần đầu tiên trang bị động cơ Hybrid tiên tiến tối ưu, công bố chính sách bán hàng và dịch vụ cho 2 mẫu xe máy điện ICON e: & CUV e:
+            </p>
+            <div class="event-pagination">
+              <button class="nav-btn" id="prev-btn">&#8249;</button>
+              <span id="event-index">1/5</span>
+              <button class="nav-btn" id="next-btn">&#8250;</button>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <main class="event-main">
+      <div class="event-wrapper">
+        <h2 class="event-section-title">TẤT CẢ TIN TỨC XE MÁY</h2>
+        <div class="event-grid">
+          
+          <!-- Tin tức 1 -->
+          <a href="../tintuc/tintuc1.html" class="event-card">
+            <img src="../images/tintucct1.png" alt="Tin tức 1">
+            <div class="event-date">04/04/2025</div>
+            <div class="event-content">Honda Việt Nam giới thiệu sản phẩm mới - Green in Motion Ra mắt Honda HR-V mới lần đầu tiên trang bị động cơ Hybrid tiên tiến tối ưu, công bố chính sách bán hàng và dịch vụ cho 2 mẫu xe máy điện ICON e: & CUV e:</div>
+          </a>
+          
+          <!-- Tin tức 2 -->
+          <a href="../tintuc/tintuc2.html" class="event-card">
+            <img src="../images/tintucct2.jpeg" alt="Tin tức 2">
+            <div class="event-date">22/02/2025</div>
+            <div class="event-content">Honda Việt Nam giới thiệu các mẫu xe phân khối lớn REBEL 500, CL500, Hornet 1000 SP, Transalp, Africa Twin phiên bản 2025</div>
+          </a>
+          
+          <!-- Tin tức 3 -->
+          <a href="../tintuc/tintuc3.html" class="event-card">
+            <img src="../images/tintucct3.png" alt="Tin tức 3">
+            <div class="event-date">12/02/2025</div>
+            <div class="event-content">Đại hội Honda Biker Rally Sơn La 2025 lần đầu tiên đổ bộ miền Bắc - All Ride in One Ride: Đa cung đường, đồng đam mê</div>
+          </a>
+          
+          <!-- Tin tức 4 -->
+          <a href="../tintuc/tintuc3.html" class="event-card">
+            <img src="../images/tintuc4.jpeg" alt="Tin tức 4">
+            <div class="event-date">05/02/2025</div>
+            <div class="event-content">Honda Việt Nam khởi động năm mới với chương trình khuyến mại “F5 giao diện, Bừng dấu ấn riêng” dành riêng cho xe Honda Vario 125/160</div>
+          </a>
+          
+          <!-- Tin tức 5 -->
+          <a href="../tintuc/tintuc5.html" class="event-card">
+            <img src="../images/tintucct5.jpeg" alt="Tin tức 5">
+            <div class="event-date">13/12/2024</div>
+            <div class="event-content">Honda Việt Nam đạt 2 giải cá nhân, 3 giải đồng đội tại Hội thi Kỹ thuật viên Xuất sắc Châu Á – Châu Đại Dương 2024</div>
+          </a>
+    
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Component -->
+    <footer class="footer-container">
+      <div class="footer-toggle" id="footerToggle">
+        <span class="arrow-icon">︿</span>
+      </div>
+    
+      <div class="footer-expanded" id="footerExpanded">
+          <div class="footer-content">
+            <div class="footer-logo-section">
+              <img src="../images/logo.png" alt="Honda Logo" class="footer-logo" />
+              <div class="footer-info">
+                <p><strong>Công ty Honda Việt Nam</strong></p>
+                <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+                <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+                <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+                <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+                <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+                <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+                <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+                <div class="footer-support-img">
+                  <img src="../images/bocongthuong.webp" alt="Bộ Công Thương">
+              </div>
+              </div>
+            </div>
+      
+            <div class="footer-links">
+              <div class="link-group">
+              <h4>Xe máy</h4>
+              <ul>
+                  <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                  <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                  <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                  <li><a href="../html/sukien.html">Sự kiện</a></li>
+                  <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                  <li><a href="../html/tintuc.html">Tin tức</a></li>
+              </ul>
+              </div>
+              <div class="link-group">
+                  <h4>Hỗ trợ thanh toán</h4>
+                  <div class="payment-icons">
+                      <img src="../images/mastercard.png" alt="MasterCard">
+                      <img src="../images/zalopay.png" alt="ZaloPay">
+                      <img src="../images/vnpay.png" alt="VNPay">
+                      <img src="../images/momo.png" alt="Momo">
+                      <img src="../images/napas.png" alt="Napas">
+                  </div>
+              </div>
+            </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <span>© 2025. Copyright by Honda VietNam</span>
+      </div>
+  </footer>
+    <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button> <!-- ▲ -->
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function ()  {
+
+        const events = [
+        {
+        date: '04/04/2025',
+        text: 'Honda Việt Nam giới thiệu sản phẩm mới - Green in Motion Ra mắt Honda HR-V mới lần đầu tiên trang bị động cơ Hybrid tiên tiến tối ưu, công bố chính sách bán hàng và dịch vụ cho 2 mẫu xe máy điện ICON e: & CUV e:',
+        image: '../images/tintucct1.png'
+        },
+        {
+        date: '22/02/2025',
+        text: 'Honda Việt Nam giới thiệu các mẫu xe phân khối lớn REBEL 500, CL500, Hornet 1000 SP, Transalp, Africa Twin phiên bản 2025',
+        image: '../images/tintucct2.jpeg'
+
+        },
+        {
+        date: '12/02/2025',
+        text: 'Đại hội Honda Biker Rally Sơn La 2025 lần đầu tiên đổ bộ miền Bắc - All Ride in One Ride: Đa cung đường, đồng đam mê',
+        image: '../images/tintucct3.png'
+        },
+        {
+        date: '05/02/2025',
+        text: 'Honda Việt Nam khởi động năm mới với chương trình khuyến mại “F5 giao diện, Bừng dấu ấn riêng” dành riêng cho xe Honda Vario 125/160',
+        image: '../images/tintucct4.jpeg'
+        },
+        {
+        date: '13/12/2024',
+        text: '“Honda Việt Nam đạt 2 giải cá nhân, 3 giải đồng đội tại Hội thi Kỹ thuật viên Xuất sắc Châu Á – Châu Đại Dương 2024',
+        image: '../images/tintucct5.jpeg'
+        }
+    ];
+
+        let currentIndex = 0;
+        const dateEl = document.getElementById("event-date");
+        const textEl = document.getElementById("event-text");
+        const indexEl = document.getElementById("event-index");
+        const imgEl = document.getElementById("banner-img");
+
+        function updateEvent(index) {
+        const event = events[index];
+        dateEl.textContent = event.date;
+        textEl.textContent = event.text;
+        indexEl.textContent = `${index + 1}/${events.length}`;
+        imgEl.src = event.image;
+        }
+
+        document.getElementById("prev-btn").addEventListener("click", () => {
+        currentIndex = (currentIndex - 1 + events.length) % events.length;
+        updateEvent(currentIndex);
+        });
+
+        document.getElementById("next-btn").addEventListener("click", () => {
+        currentIndex = (currentIndex + 1) % events.length;
+        updateEvent(currentIndex);
+        });
+
+        // Khởi tạo lần đầu
+        updateEvent(currentIndex);
+
+        // Scroll to top button
+        const scrollBtn = document.getElementById("scrollToTopBtn");
+        if (scrollBtn) {
+            scrollBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        }
+    
+        // Footer toggle
+        const footerToggle = document.getElementById("footerToggle");
+        const footerExpanded = document.getElementById("footerExpanded");
+        if (footerToggle && footerExpanded) {
+            footerToggle.addEventListener("click", () => {
+            footerExpanded.classList.toggle("show");
+            });
+        }
+        const updateCartCount = () => {
+        const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+        const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+        const countElement = document.getElementById('cart-count');
+
+        if (countElement) {
+            if (totalQuantity > 0) {
+                countElement.textContent = totalQuantity;
+                countElement.style.display = 'inline-block';
+            } else {
+                countElement.style.display = 'none';
+                }
+            }
+            };
+            updateCartCount();
+        });
+    </script>  
+  </body>
+</html>

@@ -1,0 +1,332 @@
+{
+  "[SH Mode 125] Ốp chắn bùn sau": {
+    "price": 57927.0,
+    "recommendations": [
+      {
+        "product": "SH Mode 125",
+        "confidence": 1.0,
+        "lift": 12.34
+      }
+    ]
+  },
+  "SH Mode 125": {
+    "price": 57132000.0,
+    "recommendations": [
+      {
+        "product": "[SH Mode 125] Ốp chắn bùn sau",
+        "confidence": 0.62,
+        "lift": 12.34
+      },
+      {
+        "product": "[SH Mode 125] Thảm lót chân",
+        "confidence": 0.7,
+        "lift": 12.34
+      }
+    ]
+  },
+  "[SH Mode 125] Thảm lót chân": {
+    "price": 126655.0,
+    "recommendations": [
+      {
+        "product": "SH Mode 125",
+        "confidence": 1.0,
+        "lift": 12.34
+      }
+    ]
+  },
+  "VISION": {
+    "price": 31310182.0,
+    "recommendations": [
+      {
+        "product": "[VISION] Ốp chắn bùn sau",
+        "confidence": 0.59,
+        "lift": 10.82
+      },
+      {
+        "product": "[VISION] Thảm lót chân",
+        "confidence": 0.89,
+        "lift": 10.82
+      }
+    ]
+  },
+  "[VISION] Ốp chắn bùn sau": {
+    "price": 68727.0,
+    "recommendations": [
+      {
+        "product": "VISION",
+        "confidence": 1.0,
+        "lift": 10.82
+      }
+    ]
+  },
+  "[VISION] Thảm lót chân": {
+    "price": 303382.0,
+    "recommendations": [
+      {
+        "product": "VISION",
+        "confidence": 1.0,
+        "lift": 10.82
+      }
+    ]
+  },
+  "Ốps chắn bùn trước": {
+    "price": 44182.0,
+    "recommendations": [
+      {
+        "product": "Air Blade 160/125",
+        "confidence": 1.0,
+        "lift": 8.72
+      }
+    ]
+  },
+  "Air Blade 160/125": {
+    "price": 42012000.0,
+    "recommendations": [
+      {
+        "product": "Ốps chắn bùn trước",
+        "confidence": 0.48,
+        "lift": 8.72
+      },
+      {
+        "product": "Thảm lót chân",
+        "confidence": 0.59,
+        "lift": 8.72
+      }
+    ]
+  },
+  "Thảm lót chân": {
+    "price": 260182.0,
+    "recommendations": [
+      {
+        "product": "Air Blade 160/125",
+        "confidence": 1.0,
+        "lift": 8.72
+      }
+    ]
+  },
+  "[SH160i/125i] Thảm lót chân": {
+    "price": 348545.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 0.59,
+        "lift": 7.14
+      },
+      {
+        "product": "[SH160i/125i] Ốp chắn bùn trước",
+        "confidence": 0.59,
+        "lift": 7.14
+      },
+      {
+        "product": "[SH160i/125i] Ốp chắn bùn trước",
+        "confidence": 0.59,
+        "lift": 7.14
+      },
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      },
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp chắn bùn trước": {
+    "price": 63818.0,
+    "recommendations": [
+      {
+        "product": "[SH160i/125i] Thảm lót chân",
+        "confidence": 0.68,
+        "lift": 7.14
+      },
+      {
+        "product": "[SH160i/125i] Thảm lót chân",
+        "confidence": 0.68,
+        "lift": 7.14
+      },
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "SH160i/125i": {
+    "price": 73921091.0,
+    "recommendations": [
+      {
+        "product": "[SH160i/125i] Thảm lót chân",
+        "confidence": 0.68,
+        "lift": 7.14
+      },
+      {
+        "product": "[SH160i/125i] Ốp đèn soi biển số",
+        "confidence": 0.51,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Chắn gió mặt đồng hồ",
+        "confidence": 0.5,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Thảm lót chân",
+        "confidence": 0.67,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp bầu lọc gió",
+        "confidence": 0.51,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp tay dắt sau",
+        "confidence": 0.5,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp mặt nạ trước",
+        "confidence": 0.51,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp két tản nhiệt",
+        "confidence": 0.5,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp pô",
+        "confidence": 0.49,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Thảm lót chân",
+        "confidence": 0.4,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp chắn bùn trước",
+        "confidence": 0.59,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp gác chân sau",
+        "confidence": 0.51,
+        "lift": 7.07
+      },
+      {
+        "product": "[SH160i/125i] Ốp chắn bùn sau",
+        "confidence": 0.5,
+        "lift": 7.07
+      },
+      {
+        "product": "Móc treo chìa khóa",
+        "confidence": 0.41,
+        "lift": 1.76
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp gác chân sau": {
+    "price": 132534.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Chắn gió mặt đồng hồ": {
+    "price": 142363.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp chắn bùn sau": {
+    "price": 63818.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp bầu lọc gió": {
+    "price": 215018.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp tay dắt sau": {
+    "price": 270000.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp mặt nạ trước": {
+    "price": 260182.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp pô": {
+    "price": 234655.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp két tản nhiệt": {
+    "price": 185563.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "[SH160i/125i] Ốp đèn soi biển số": {
+    "price": 126655.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 1.0,
+        "lift": 7.07
+      }
+    ]
+  },
+  "Móc treo chìa khóa": {
+    "price": 11782.0,
+    "recommendations": [
+      {
+        "product": "SH160i/125i",
+        "confidence": 0.25,
+        "lift": 1.76
+      }
+    ]
+  }
+}

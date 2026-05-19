@@ -1,0 +1,62 @@
+[
+  {
+    "product_name":"VISION - Phiên Bản Thể Thao - Xám Đen",
+    "quantity":765,
+    "image_url":"images\/vision-tt-xamden-6.png",
+    "product_url": "../xetayga/vision.html"
+  },
+  {
+    "product_name":"Blade - Phiên Bản Thể Thao - Đen",
+    "quantity":732,
+    "image_url":"images\/blade-tt-den-6.png",
+    "product_url": "../xeso/blade.html"
+  },
+  {
+    "product_name":"Air Blade 160\/125  - Phiên Bản Thể Thao - Xám Đỏ Đen",
+    "quantity":732,
+    "image_url":"images\/ab160i-tt-xamdoden-6.png",
+    "product_url": "../xetayga/ab160.html"
+  },
+  {
+    "product_name":"SH Mode 125  - Phiên Bản Thể Thao - Xám Đen",
+    "quantity":725,
+    "image_url":"images\/shmode-tt-xamden-6.png",
+    "product_url": "../xetayga/shmode.html"
+  },
+  {
+    "product_name":"Blade - Phiên Bản Đặc Biệt - Đen",
+    "quantity":721,
+    "image_url":"images\/blade-db-den-6.png",
+    "product_url": "../xeso/blade.html"
+  },
+  {
+    "product_name":"VISION - Phiên Bản Cao Cấp - Đỏ Đen",
+    "quantity":718,
+    "image_url":"images\/vision-cc-doden-6.png",
+    "product_url": "../xetayga/vision.html"
+  },
+  {
+    "product_name":"Wave RSX - Phiên Bản Tiêu Chuẩn - Đỏ Đen",
+    "quantity":717,
+    "image_url":"images\/waversx-tc-doden-6.png",
+    "product_url": "../xeso/waversx.html"
+  },
+  {
+    "product_name":"SH Mode 125 - Phiên Bản Cao Cấp - Đỏ Đen",
+    "quantity":716,
+    "image_url":"images\/shmode-cc-doden-6.png",
+    "product_url": "../xetayga/shmode.html"
+  },
+  {
+    "product_name":"VISION - Phiên Bản Cao Cấp - Xanh Đen",
+    "quantity":716,
+    "image_url":"images\/vision-cc-xanhden-6.png",
+    "product_url": "../xetayga/vision.html"
+  },
+  {
+    "product_name":"Wave RSX - Phiên Bản Thể Thao - Trắng Đen Bạc",
+    "quantity":711,
+    "image_url":"images\/waversx-tt-trangdenbac-6.png",
+    "product_url": "../xeso/waversx.html"
+  }
+]

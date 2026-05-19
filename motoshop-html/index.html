@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoShop - Cửa hàng xe máy</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..."
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="MotoShop Logo">
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+                <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                    <div class="dropdown-content">
+                        <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                        <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                        <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                        <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                    </div>
+                </li>
+                <li><a href="../html/sukien.html">Sự Kiện</a></li>
+                <li><a href="../html/tintuc.html">Tin Tức</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <div class="slider">
+            <img src="images/banner_1.webp" class="slide" alt="Image 1">
+            <img src="images/banner_2.webp" class="slide" alt="Image 2">
+            <img src="images/banner4.jpg" class="slide" alt="Image 3">
+            <img src="images/banner5.jpg" class="slide" alt="Image 4">
+            <img src="images/banner6.jpg" class="slide" alt="Image 5">
+            <img src="images/banner7.jpg" class="slide" alt="Image 5">
+            <button class="prev">&lt;</button>
+            <button class="next">&gt;</button>
+        </div>
+    </div>
+
+    <main>
+        <h2 class="product-title">Các dòng xe Honda chính hãng</h2>
+        <section class="product-list">
+            <div class="filter-container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">Tất Cả</button>
+                    <button class="filter-btn" data-category="xe-so">Xe Số</button>
+                    <button class="filter-btn" data-category="xe-ga">Xe Tay Ga</button>
+                    <button class="filter-btn" data-category="xe-con">Xe Côn Tay</button>
+                </div>
+            </div>
+            <div class="product-container" id="product-container"></div>
+            <button id="load-more-btn" class="btn">Xem thêm</button>
+        </section>
+
+        <div class="top-selling-products">
+            <h2>🏆 Top Sản Phẩm Bán Chạy</h2>
+            <div class="top-products-carousel">
+                <button class="carousel-btn left-btn">&lt;</button>
+                <div id="top-products-list" class="product-grid"></div>
+                <button class="carousel-btn right-btn">&gt;</button>
+            </div>
+        </div>
+
+        <!-- Hình quảng cáo theo mùa -->
+        <div class="seasonal-ad">
+            <img src="images/banner_3.jpg" alt="Quảng cáo theo mùa">
+        </div>
+
+        <!-- Phần Phụ tùng chính hãng -->
+        <h2 class="section-title">Phụ tùng chính hãng</h2>
+        <section class="accessories-section">
+            <div class="accessory-buttons">
+                <button class="accessory-btn" data-type="brakes">
+                    <img src="images/mu.webp" alt="Mũ Bảo Hiểm">
+                    <p>Mũ Bảo Hiểm</p>
+                </button>
+                <button class="accessory-btn" data-type="tires">
+                    <img src="images/phutung.webp" alt="Phụ Tùng">
+                    <p>Phụ Tùng</p>
+                </button>
+                <button class="accessory-btn" data-type="engine">
+                    <img src="images/daunhot.webp" alt="Dầu Nhớt">
+                    <p>Dầu Nhớt</p>
+                </button>
+            </div>
+        </section>
+        <div class="accessory-list" id="accessory-list"></div>
+    </main>
+    <!-- Footer Component -->
+    <footer class="footer-container">
+        <div class="footer-toggle" id="footerToggle">
+          <span class="arrow-icon">︿</span>
+        </div>
+      
+        <div class="footer-expanded" id="footerExpanded">
+            <div class="footer-content">
+              <div class="footer-logo-section">
+                <img src="images/logo.png" alt="Honda Logo" class="footer-logo" />
+                <div class="footer-info">
+                  <p><strong>Công ty Honda Việt Nam</strong></p>
+                  <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+                  <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+                  <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+                  <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+                  <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+                  <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+                  <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+                  <div class="footer-support-img">
+                    <img src="images/bocongthuong.webp" alt="Bộ Công Thương">
+                </div>
+                </div>
+              </div>
+        
+              <div class="footer-links">
+                <div class="link-group">
+                <h4>Xe máy</h4>
+                <ul>
+                    <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                    <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                    <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                    <li><a href="../html/sukien.html">Sự kiện</a></li>
+                    <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                    <li><a href="../html/tintuc.html">Tin tức</a></li>
+                </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Hỗ trợ thanh toán</h4>
+                    <div class="payment-icons">
+                        <img src="images/mastercard.png" alt="MasterCard">
+                        <img src="images/zalopay.png" alt="ZaloPay">
+                        <img src="images/vnpay.png" alt="VNPay">
+                        <img src="images/momo.png" alt="Momo">
+                        <img src="images/napas.png" alt="Napas">
+                    </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+          <a href="#">Terms and Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+          <span>© 2025. Copyright by Honda VietNam</span>
+        </div>
+    </footer>
+  <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button> <!-- ▲ -->
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        fetch("App/App/top_selling_products.json")
+            .then(res => res.json())
+            .then(data => {
+                const container = document.getElementById("top-products-list");
+                const leftBtn = document.querySelector(".left-btn");
+                const rightBtn = document.querySelector(".right-btn");
+    
+                let currentIndex = 0;
+                const productsPerPage = 4;
+                let products = [...data];
+    
+                function renderProducts() {
+                    container.innerHTML = "";
+                    let visibleProducts = products.slice(currentIndex, currentIndex + productsPerPage);
+    
+                    if (visibleProducts.length < productsPerPage) {
+                        visibleProducts = visibleProducts.concat(
+                            products.slice(0, productsPerPage - visibleProducts.length)
+                        );
+                    }
+    
+                    visibleProducts.forEach(product => {
+                        const div = document.createElement("div");
+                        div.classList.add("product-card");
+                        div.innerHTML = `
+                            <a href="${product.product_url}">
+                                <img src="${product.image_url}" alt="${product.product_name}">
+                                <h3>${product.product_name}</h3>
+                                <p>Đã bán: ${product.quantity}</p>
+                            </a>
+                        `;
+                        container.appendChild(div);
+                    });
+                }
+    
+                renderProducts();
+    
+                rightBtn.addEventListener("click", () => {
+                    currentIndex += productsPerPage;
+                    if (currentIndex >= products.length) {
+                        currentIndex = currentIndex % products.length;
+                    }
+                    renderProducts();
+                });
+    
+                leftBtn.addEventListener("click", () => {
+                    currentIndex -= productsPerPage;
+                    if (currentIndex < 0) {
+                        currentIndex = products.length - (products.length % productsPerPage || productsPerPage);
+                    }
+                    renderProducts();
+                });
+            })
+            .catch(err => console.error("Lỗi tải top sản phẩm:", err));
+    });
+    </script>
+</body>
+</html>

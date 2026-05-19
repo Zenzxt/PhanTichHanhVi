@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoShop - Cửa hàng xe máy</title>
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/phukienvaphutung.css" />
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+        <div class="logo">
+            <img src="../images/logo.png" alt="MotoShop Logo">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="header-icons">
+            <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+            <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Trang Chủ</a></li>
+            <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                <div class="dropdown-content">
+                    <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                    <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                    <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                    <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                </div>
+            </li>
+            <li><a href="../html/sukien.html">Sự Kiện</a></li>
+            <li><a href="../html/tintuc.html">Tin Tức</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <div class="banner">
+    <div class="slider-switch">
+      <img id="bannerImage" src="../images/bannermu.jpg" alt="Banner phụ kiện" />
+      <button class="prev">&lt;</button>
+      <button class="next">&gt;</button>
+    </div>
+  </div>
+
+  <main class="product-main">
+    <!-- Thanh chọn loại phụ kiện riêng biệt -->
+    <section class="product-filter-container">
+      <div class="product-filters">
+        <button data-type="tatca">Tất cả</button>
+        <button data-type="brakes">Mũ Bảo Hiểm</button>
+        <button data-type="accessory">Phụ Kiện</button>
+        <button data-type="tires">Phụ Tùng</button>
+        <button data-type="engine">Dầu Nhờn và Hóa Chất</button>
+      </div>
+    </section>
+
+    <div class="accessory-search-bar">
+      <input type="text" id="searchInput" placeholder="Tìm kiếm phụ kiện...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+  
+    <!-- Danh sách sản phẩm -->
+    <section class="phukien-product-list">
+      <div id="phukien-product-container" class="phukien-product-container"></div>
+    </section>
+  
+    <!-- Phân trang -->
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <!-- Footer Component -->
+  <footer class="footer-container">
+    <div class="footer-toggle" id="footerToggle">
+      <span class="arrow-icon">︿</span>
+    </div>
+  
+    <div class="footer-expanded" id="footerExpanded">
+        <div class="footer-content">
+          <div class="footer-logo-section">
+            <img src="../images/logo.png" alt="Honda Logo" class="footer-logo" />
+            <div class="footer-info">
+              <p><strong>Công ty Honda Việt Nam</strong></p>
+              <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+              <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+              <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+              <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+              <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+              <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+              <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+              <div class="footer-support-img">
+                <img src="../images/bocongthuong.webp" alt="Bộ Công Thương">
+            </div>
+            </div>
+          </div>
+    
+          <div class="footer-links">
+            <div class="link-group">
+            <h4>Xe máy</h4>
+            <ul>
+                <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                <li><a href="../html/sukien.html">Sự kiện</a></li>
+                <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                <li><a href="../html/tintuc.html">Tin tức</a></li>
+            </ul>
+            </div>
+            <div class="link-group">
+                <h4>Hỗ trợ thanh toán</h4>
+                <div class="payment-icons">
+                    <img src="../images/mastercard.png" alt="MasterCard">
+                    <img src="../images/zalopay.png" alt="ZaloPay">
+                    <img src="../images/vnpay.png" alt="VNPay">
+                    <img src="../images/momo.png" alt="Momo">
+                    <img src="../images/napas.png" alt="Napas">
+                </div>
+            </div>
+          </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Cookie Policy</a>
+      <span>© 2025. Copyright by Honda VietNam</span>
+    </div>
+</footer>
+  <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button>
+  
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+      const products = [
+            { img: "../images/muhiway.png", name: "Mũ Hiway Tiêu Chuẩn", category: "brakes", price: 136473 },
+            { img: "../images/mujetthoitrang.png", name: "Mũ Jet Thời Trang", category: "brakes", price: 313200 },
+            { img: "../images/mujetcd.png", name: "Mũ Jet Cổ Điển", category: "brakes", price: 411382 },
+            { img: "../images/munex30.jpg", name: "Mũ cả đầu không cằm Nex 30", category: "brakes", price: 669000 },
+            { img: "../images/munex70.jpg", name: "Mũ cả đầu Nex 70", category: "brakes", price: 1099000 },
+            { img: "../images/moctreochiukhoa.jpg", name: "Móc treo chìa khóa", category: "accessory", price: 11782 },
+            { img: "../images/opsmartkey3nut.jpg", name: "Ốp chìa khóa Smartkey 3 nút", category: "accessory", price: 36327 },
+            { img: "../images/opsmartkey2nut.jpg", name: "Ốp chìa khóa Smartkey 2 nút", category: "accessory", price: 36327 },
+            { img: "../images/opchanbuntruoc.jpg", name: "Ốps chắn bùn trước", category: "accessory", price: 44182 },
+            { img: "../images/opchanbunsauwinnerx.jpg", name: "[WINNER X] Ốp chắn bùn sau", category: "accessory", price: 44182 },
+            { img: "../images/opchanbunsauvision.png", name: "[VISION] Ốp chắn bùn sau", category: "accessory", price: 68727 },
+            { img: "../images/opchanbunsaushmode.png", name: "[SH Mode 125] Ốp chắn bùn sau", category: "accessory", price: 57927 },
+            { img: "../images/opchanbuntruoclead.jpg", name: "[LEAD ABS] Ốp chắn bùn trước", category: "accessory", price: 49091 },
+            { img: "../images/opchanbuntruocsh160i.png", name: "[SH160i/125i] Ốp chắn bùn trước", category: "accessory", price: 63818 },
+            { img: "../images/opchanbuntruocshmode.png", name: "[SH Mode 125] Ốp chắn bùn trước", category: "accessory", price: 57819 },
+            { img: "../images/opchanbuntruocvision.png", name: "[VISION] Ốp chắn bùn trước", category: "accessory", price: 68727 },
+            { img: "../images/opchanbuntruocwinnerx.jpg", name: "[WINNER X] Ốp chắn bùn trước", category: "accessory", price: 44182 },
+            { img: "../images/opchanbunsaush160i.png", name: "[SH160i/125i] Ốp chắn bùn sau", category: "accessory", price: 63818 },
+            { img: "../images/opchanbunsaulead.png", name: "[LEAD ABS] Ốp chắn bùn sau", category: "accessory", price: 54000 },
+            { img: "../images/chanbuntrongwinnerx.jpg", name: "[WINNER X] Ốp chắn bùn trong", category: "accessory", price: 93273 },
+            { img: "../images/boopchanbuntruocsuperclub.png", name: "[Super Cub C125] Bộ ốp chắn bùn trước", category: "accessory", price: 325000 },
+            { img: "../images/opchanbunsau.jpg", name: "Ốp chắn bùn sau", category: "accessory", price: 58909 },
+            { img: "../images/opbaulocgio.jpg", name: "Ốp bầu lọc gió", category: "accessory", price: 162000 },
+            { img: "../images/opbaulocgiolead.jpg", name: "[LEAD ABS] Ốp bầu lọc gió", category: "accessory", price: 137455 },
+            { img: "../mages/opbaulocgiosh160i.png", name: "[SH160i/125i] Ốp bầu lọc gió", category: "accessory", price: 215018 },
+            { img: "../images/opbaulocgiosh350i.jpg", name: "[SH350i] Ốp bầu lọc gió", category: "accessory", price: 314182 },
+            { img: "../images/opbaulocgioshmode.png", name: "[SH Mode 125] Ốp bầu lọc gió", category: "accessory", price: 171818 },
+            { img: "../images/opbaulocgiovario160.jpg", name: "[VARIO 160] Ốp bầu lọc gió", category: "accessory", price: 162000 },
+            { img: "../images/opbaulocgiovision.png", name: "[VISION] Ốp bầu lọc gió", category: "accessory", price: 191455 },
+            { img: "../images/opbolead.jpg", name: "[LEAD ABS] Ốp pô", category: "accessory", price: 162000 },
+            { img: "../images/oppo.jpg", name: "Ốp pô", category: "accessory", price: 186545 },
+            { img: "../images/opposh160i.png", name: "[SH160i/125i] Ốp pô", category: "accessory", price: 234655 },
+            { img: "../images/opposh350i.jpg", name: "[SH350i] Ốp pô", category: "accessory", price: 309273 },
+            { img: "../images/opposhmode.png", name: "[SH Mode 125] Ốp pô", category: "accessory", price: 205200 },
+            { img: "../images/oppovario160.jpg", name: "[VARIO 160] Ốp pô", category: "accessory", price: 171818 },
+            { img: "../images/oppovision.png", name: "[VISION] Ốp pô", category: "accessory", price: 171818 },
+            { img: "../images/oppowinnerx.jpg", name: "[WINNER X] Ốp pô", category: "accessory", price: 162000 },
+            { img: "../images/opduoipovario160.jpg", name: "[VARIO 160] Ốp đuôi pô", category: "accessory", price: 103091 },
+            { img: "../images/opduoipowinnerx.jpg", name: "[WINNER X] Ốp đuôi pô", category: "accessory", price: 117818 },
+            { img: "../images/opdensoibiensosh160i.png", name: "[SH160i/125i] Ốp đèn soi biển số", category: "accessory", price: 126655 },
+            { img: "../images/opdensoibiensoshmode.png", name: "[SH Mode 125] Ốp đèn soi biển số", category: "accessory", price: 126655 },
+            { img: "../images/opdensoibiensovision.png", name: "[VISION] Ốp đèn soi biển số", category: "accessory", price: 127637 },
+            { img: "../images/opdongcotraiphai.jpg", name: "Ốp động cơ trái phải", category: "accessory", price: 5547000 },
+            { img: "../images/opgacchansau.jpg", name: "Ốp gác chân sau", category: "accessory", price: 93273 },
+            { img: "../images/opgacchansaush160i.png", name: "[SH160i/125i] Ốp gác chân sau", category: "accessory", price: 132534 },
+            { img: "../images/opgacchansaushmode.png", name: "[SH Mode 125] Ốp gác chân sau", category: "accessory", price: 137455 },
+            { img: "../images/boopgacchansautaiphailead.jpg", name: "[LEAD ABS] Bộ ốp gác chân sau trái phải", category: "accessory", price: 88363 },
+            { img: "../images/opketnuoc.jpg", name: "Ốp két nước", category: "accessory", price: 78545 },
+            { img: "../images/opketannhietlead.jpg", name: "[LEAD ABS] Ốp két tản nhiệt", category: "accessory", price: 157091 },
+            { img: "../images/opkettannhiet.jpg", name: "Ốp két tản nhiệt", category: "accessory", price: 152182 },
+            { img: "../images/opkettannhiet.png", name: "Ốp két tản nhiệt", category: "accessory", price: 1967000 },
+            { img: "../images/opkettannhietsh160i.png", name: "[SH160i/125i] Ốp két tản nhiệt", category: "accessory", price: 185563 },
+            { img: "../images/opkettannhietshmode.png", name: "[SH Mode 125] Ốp két tản nhiệt", category: "accessory", price: 166909 },
+            { img: "../images/opkettannhietvario.jpg", name: "[VARIO 160] Ốp két tản nhiệt", category: "accessory", price: 166909 },
+            { img: "../images/opmatnatruoc.jpg", name: "Ốp mặt nạ trước", category: "accessory", price: 166909 },
+            { img: "../images/opmatnatruoclead.jpg", name: "[LEAD ABS] Ốp mặt nạ trước", category: "accessory", price: 152182 },
+            { img: "../images/opmatnatruocsh160i.png", name: "[SH160i/125i] Ốp mặt nạ trước", category: "accessory", price: 260182 },
+            { img: "../images/opmatnatruocvision.png", name: "[VISION] Ốp mặt nạ trước", category: "accessory", price: 250363 },
+            { img: "../images/opmatnatruocwinnerx.jpg", name: "[WINNER X] Ốp mặt nạ trước", category: "accessory", price: 147273 },
+            { img: "../images/matnatruocsh350i.jpg", name: "[SH350i] Mặt nạ trước", category: "accessory", price: 495818 },        
+            { img: "../images/optaydatsaush160i.png", name: "[SH160i/125i] Ốp tay dắt sau", category: "accessory", price: 270000 },
+            { img: "../images/optaydatsaushmode.png", name: "[SH Mode 125] Ốp tay dắt sau", category: "accessory", price: 264109 },
+            { img: "../images/optaydatsauvario160.jpg", name: "[VARIO 160] Ốp tay dắt sau", category: "accessory", price: 186545 },
+            { img: "../images/optaydatsauvision.png", name: "[VISION] Ốp tay dắt sau", category: "accessory", price: 250363 },
+            { img: "../images/tamchangamxe.jpg", name: "Tấm chắn gầm xe", category: "accessory", price: 7644000 },
+            { img: "../images/opnapbinhxanglead.jpg", name: "[LEAD ABS] Ốp nắp bình xăng", category: "accessory", price: 73637 },
+            { img: "../images/tamdanbinhxang.jpg", name: "Tấm dán bình xăng", category: "accessory", price: 370000 },
+            { img: "../images/tamdancanhbinhxang.png", name: "Tấm dán cạnh bình xăng", category: "accessory", price: 406000 },
+            { img: "../images/tamdangiuabinhxang.png", name: "Tấm dán giữa bình xăng", category: "accessory", price: 219000 },
+            { img: "../images/tamdannapbinhxang.png", name: "Tấm dán nắp bình xăng", category: "accessory", price: 142000 },
+            { img: "../images/tamdanthanbinhxang.jpg", name: "Tấm dán thân bình xăng", category: "accessory", price: 575000 },               
+            { img: "../images/temvanh.png", name: "Tem vành", category: "accessory", price: 834000 },        
+            { img: "../images/temdam84hondabike.jpg", name: "Tem dán 84HondaBikers", category: "accessory", price: 79000 },
+            { img: "../images/opthanxetraiphaiwinnerx.jpg", name: "[WINNER X] Ốp thân xe trái phải", category: "accessory", price: 235637 },
+            { img: "../images/botemtrangtribacden.jpg", name: "Bộ tem trang trí bạc đen", category: "accessory", price: 237600 },
+            { img: "../images/botemtrangtricam.jpg", name: "Bộ tem trang trí - Cam", category: "accessory", price: 270000 },
+            { img: "../images/botemtrangtricamvision.png", name: "[VISION] Bộ tem trang trí - Cam ", category: "accessory", price: 237600 },
+            { img: "../images/botemtrangtrido.jpg", name: "Bộ tem trang trí - Đỏ", category: "accessory", price: 270000 },
+            { img: "../images/botemtrangtridobac.jpg", name: "Bộ tem trang trí - Đỏ bạc", category: "accessory", price: 237600 },
+            { img: "../images/botemtrangtridovison.png", name: "[VISION] Bộ tem trang trí - Đỏ", category: "accessory", price: 237600 },
+            { img: "../images/botemtrangtrinau.jpg", name: "Bộ tem trang trí - Nâu", category: "accessory", price: 270000 },
+            { img: "../images/botemtrangtrish160i.jpg", name: "[SH160i/125i] Bộ tem trang trí", category: "accessory", price: 322920 },      
+            { img: "../images/botemtrangtrixam.jpg", name: "Bộ tem trang trí - Xám", category: "accessory", price: 270000 },
+            { img: "../images/botemtrangtrixamcam.jpg", name: "Bộ tem trang trí - Xám cam", category: "accessory", price: 237600 },
+            { img: "../images/botemtrangtrixanh.jpg", name: "Bộ tem trang trí - Xanh", category: "accessory", price: 270000 },
+            { img: "../images/botemtrangtrixanhvision.png", name: "[VISION] Bộ tem trang trí - Xanh", category: "accessory", price: 237600 },
+            { img: "../images/opmatdonghowinnerx.jpg", name: "[WINNER X] Ốp mặt đông hồ", category: "accessory", price: 98182 },
+            { img: "../images/changiomatdongho.jpg", name: "Chắn gió mặt đồng hồ", category: "accessory", price: 122727 },
+            { img: "../images/changiomatdonghoabsvario160.jpg", name: "[VARIO 160] Chắn gió mặt đồng hồ ABS", category: "accessory", price: 112909 },
+            { img: "../images/changiomatdonghocbsvario160.jpg", name: "[VARIO 160] Chắn gió mặt đồng hồ CBS", category: "accessory", price: 112909 },
+            { img: "../images/changiomatdonghosh160i.png", name: "[SH160i/125i] Chắn gió mặt đồng hồ", category: "accessory", price: 142363 },
+            { img: "../images/changiomatdonghovision.png", name: "[VISION] Chắn gió mặt đồng hồ", category: "accessory", price: 162000 },
+            { img: "../images/gacbaga.jpg", name: "Gác baga", category: "accessory", price: 180000 },
+            { img: "../images/gacdechansauj.png", name: "Gác để chân sau", category: "accessory", price: 1369000 },
+            { img: "../images/giachohangsausupercub.png", name: "[Super Cub C125] Giá chở hàng sau", category: "accessory", price: 1470000 },
+            { img: "../images/giadechanchinh.png", name: "Giá để chân (chính)", category: "accessory", price: 1599000 },        
+            { img: "../images/dechanchongcanh.jpg", name: "Đế chân chống cạnh", category: "accessory", price: 839000 },
+            { img: "../images/hopdungdienthoaiwinnerx.jpg", name: "[WINNER X] Hộp đựng điện thoại", category: "accessory", price: 235637 },
+            { img: "../images/napchupdauphanh.jpg", name: "Nắp chụp dầu phanh", category: "accessory", price: 513000 },
+            { img: "../images/opchupdauphanhsau.jpg", name: "Ốp chụp dầu phanh", category: "accessory", price: 513000 },        
+            { img: "../images/napdayvanlop.png", name: "Nắp đậy van lốp", category: "accessory", price: 144000 },
+            { img: "../images/thamlotchan.jpg", name: "Thảm lót chân", category: "accessory", price: 260182 },
+            { img: "../images/thamlotchanlead.jpg", name: "[LEAD ABS] Thảm lót chân", category: "accessory", price: 260182 },
+            { img: "../images/thamlotchansh160i.png", name: "[SH160i/125i] Thảm lót chân", category: "accessory", price: 348545 },
+            { img: "../images/thamlotchansh350i.jpg", name: "[SH350i] Thảm lót chân", category: "accessory", price: 412363 },
+            { img: "../images/thamlotchanshmode.png", name: "[SH Mode 125] Thảm lót chân", category: "accessory", price: 126655 },
+            { img: "../images/thamlotchanvario125.png", name: "[VARIO 125] Thảm lót chân", category: "accessory", price: 116837 },
+            { img: "../images/thamlotchanvario160.jpg", name: "[VARIO 160] Thảm lót chân", category: "accessory", price: 270000 },
+            { img: "../images/thamlotchanvision.png", name: "[VISION] Thảm lót chân", category: "accessory", price: 126655 },
+            { img: "../images/thamlotchanvision1.png", name: "[VISION] Thảm lót chân", category: "accessory", price: 303382 },
+            { img: "../images/tayphanh.jpg", name: "Tay phanh", category: "accessory", price: 5640000 },
+            { img: "../images/quathamdau.jpg", name: "Que thăm dầu", category: "accessory", price: 649000 },
+            { img: "../images/matnadentruoc.jpg", name: "Mặt nạ đèn trước", category: "accessory", price: 1585000 },
+            { img: "../images/kepcaitaylai.jpg", name: "Kẹt cài tay lái", category: "accessory", price: 1112000 },
+            { img: "../images/baovedongco.jpg", name: "Bảo vệ động cơ", category: "accessory", price: 11372000 },
+            { img: "../images/gacdechansau.jpg", name: "Gác để chân sau", category: "accessory", price: 17198000 },
+            { img: "../images/chanchongsau.png", name: "Chân chống sau", category: "accessory", price: 2369000 },
+            { img: "../images/baovetaylai.jpg", name: "Bảo vệ tay lái", category: "accessory", price: 3822000 },
+            { img: "../images/opbaovegamxe.jpg", name: "Ốp bảo vệ gầm xe", category: "accessory", price: 3868000 },
+            { img: "../images/bokithayenxe.png", name: "Bộ kit hạ yên xe", category: "accessory", price: 4490000 },  
+            { img: "../images/locgio.png", name: "Tấm lọc gió", category: "tires", price: 51000 },
+            { img: "../images/bugi.jpg", name: "Bugi", category: "tires", price: 40000 },
+            { img: "../images/bomaphanh.jpg", name: "Bộ má phanh", category: "tires", price: 61000 },
+            { img: "../images/bomaphanhdau.jpg", name: "Bộ má phanh dầu", category: "tires", price: 113000 },
+            { img: "../images/bonhongxich.png", name: "Bộ nhông xích", category: "tires", price: 175000 },
+            { img: "../images/acquy.png", name: "Ác quy", category: "tires", price: 239000 },
+            { img: "../images/lopsau.png", name: "Lớp sau", category: "tires", price: 228000 },
+            { img: "../images/loptruoc.jpg", name: "Lớp trước", category: "tires", price: 191000 },
+            { img: "../images/dautonghop4tsl10w-30mapro.png", name: "Dầu Tổng hợp Cao cấp 4T SL 10W-30 MA Pro Honda", category: "engine", price: 309000 },
+            { img: "../images/daunhonxeso4tsl10w-30mapro.png", name: "Dầu nhờn xe số 4T SL 10W-30 MA Pro Honda", category: "engine", price: 84000 },
+            { img: "../images/daunhonxega4tsl10w-30mbpro.png", name: "Dầu nhờn xe ga 4T SL 10W-30 MB Pro Honda", category: "engine", price: 89000 },
+            { img: "../images/daunhonxeso4tsl10w-30mapro200l.png", name: "Dầu nhờn xe số 4T SL 10W-30 MA Pro Honda (200L)", category: "engine", price: 91210 },
+            { img: "../images/daunhonxeso4tsl10w-30mapro200l.png", name: "Dầu nhờn xe ga 4T SL 10W-30 MB Pro Honda (200L)", category: "engine", price: 108050 },
+            { img: "../images/daulamsachboitronxich.png", name: "Dầu làm sạch và bôi trơn xích (sên) tải Honda", category: "engine", price: 199000 },
+            { img: "../images/nuoclammat.png", name: "Nước làm mát", category: "engine", price: 38000 },
+            { img: "../images/dungdichvesinhkimphun.jpg", name: "Dung dịch vệ sinh kim phun và buồng đốt xe máy", category: "engine", price: 52000 },
+            { img: "../images/daugiamxoc.jpg", name: "Dầu giảm sốc", category: "engine", price: 35000 },
+            { img: "../images/dauhopso.jpg", name: "Dầu hộp số", category: "engine", price: 36000 },
+            { img: "../images/dauphanh.jpg", name: "Dầu phanh", category: "engine", price: 50000 },
+            ];
+        
+            const ITEMS_PER_PAGE = 12;
+            let currentPage = 1;
+            let currentType = "tatca";
+            let searchTerm = "";
+        
+            const productList = document.getElementById("phukien-product-container");
+            const filterButtons = document.querySelectorAll(".product-filters button");
+            const paginationContainer = document.getElementById("pagination");
+            const searchInput = document.getElementById("searchInput");
+            const bannerImage = document.getElementById("bannerImage");
+        
+            const categoryBanners = {
+                "tatca": "../images/bannermu.jpg",
+                "brakes": "../images/bannermu.jpg",
+                "accessory": "../images/bannerphukien.png",
+                "tires": "../images/bannerphutung.jpg",
+                "engine": "../images/banner_2.webp"
+            };
+        
+            function formatPrice(price) {
+                return price.toLocaleString("vi-VN") + " VNĐ";
+            }
+        
+            function renderProducts(filteredProducts) {
+                productList.innerHTML = "";
+        
+                const start = (currentPage - 1) * ITEMS_PER_PAGE;
+                const end = start + ITEMS_PER_PAGE;
+                const paginatedProducts = filteredProducts.slice(start, end);
+        
+                paginatedProducts.forEach(product => {
+                    const productCard = document.createElement("div");
+                    productCard.className = "phukien-product";
+        
+                    productCard.innerHTML = `
+                        <div class="phukien-product-image-wrapper">
+                            <img src="${product.img}" alt="${product.name}">
+                        </div>
+                        <h3 class="phukien-product-name">${product.name}</h3>
+                        <p class="phukien-product-price">${formatPrice(product.price)}</p>
+                    `;
+        
+                    productList.appendChild(productCard);
+                });
+        
+                renderPagination(filteredProducts.length);
+            }
+        
+            function renderPagination(totalItems) {
+                const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+                paginationContainer.innerHTML = "";
+        
+                function createButton(text, onClick, isActive = false) {
+                    const button = document.createElement("button");
+                    button.textContent = text;
+                    if (isActive) button.classList.add("active");
+                    button.addEventListener("click", onClick);
+                    return button;
+                }
+        
+                // << quay về đầu
+                if (currentPage >= 4) {
+                    paginationContainer.appendChild(createButton("<<", () => {
+                        currentPage = 1;
+                        applyFilters();
+                    }));
+                }
+        
+                // < lùi về trang trước
+                if (currentPage > 1) {
+                    paginationContainer.appendChild(createButton("<", () => {
+                        currentPage--;
+                        applyFilters();
+                    }));
+                }
+        
+                // Nếu currentPage >= 4 thì thêm dấu ...
+                if (currentPage >= 4) {
+                    const dot = document.createElement("span");
+                    dot.textContent = "...";
+                    paginationContainer.appendChild(dot);
+                }
+        
+                // Hiển thị 3 nút số: currentPage ở giữa nếu có thể
+                let startPage = Math.max(1, currentPage - 1);
+                let endPage = Math.min(totalPages, currentPage + 1);
+        
+                if (currentPage === 1) {
+                    endPage = Math.min(totalPages, 3);
+                } else if (currentPage === totalPages) {
+                    startPage = Math.max(1, totalPages - 2);
+                }
+        
+                for (let i = startPage; i <= endPage; i++) {
+                    paginationContainer.appendChild(createButton(i, () => {
+                        currentPage = i;
+                        applyFilters();
+                    }, i === currentPage));
+                }
+        
+                // > sang trang tiếp theo
+                if (currentPage < totalPages) {
+                    paginationContainer.appendChild(createButton(">", () => {
+                        currentPage++;
+                        applyFilters();
+                    }));
+                }
+        
+                // >> đến trang cuối
+                if (currentPage <= totalPages - 3) {
+                    paginationContainer.appendChild(createButton(">>", () => {
+                        currentPage = totalPages;
+                        applyFilters();
+                    }));
+                }
+            }
+        
+            function applyFilters() {
+                const filteredProducts = products.filter(p => {
+                    const matchType = currentType === "tatca" || p.category === currentType;
+                    const matchSearch = p.name.toLowerCase().includes(searchTerm.toLowerCase());
+                    return matchType && matchSearch;
+                });
+        
+                renderProducts(filteredProducts);
+                renderPagination(filteredProducts.length);
+            }
+        
+            // Sự kiện tìm kiếm
+            searchInput.addEventListener("input", (e) => {
+                searchTerm = e.target.value;
+                currentPage = 1;
+                applyFilters();
+            });
+
+            const defaultBtn = document.querySelector('.product-filters button[data-type="tatca"]');
+            if (defaultBtn) {
+            defaultBtn.classList.add("active");
+            }
+            // Sự kiện filter theo loại
+            filterButtons.forEach(button => {
+                button.addEventListener("click", () => {
+                    currentType = button.dataset.type;
+                    currentPage = 1;
+        
+                    filterButtons.forEach(b => b.classList.remove("active"));
+                    button.classList.add("active");
+
+                    // Cập nhật banner tương ứng
+                    const newBanner = categoryBanners[currentType];
+                    if (newBanner) {
+                        bannerImage.src = newBanner;
+                    }
+        
+                    applyFilters();
+                });
+            });
+        
+            // Banner chuyển ảnh
+            const bannerImages = [
+                "../images/bannermu.jpg",
+            ];
+            let bannerIndex = 0;
+        
+            function updateBanner() {
+                bannerImage.src = bannerImages[bannerIndex];
+            }
+        
+            document.querySelector(".next").addEventListener("click", () => {
+                bannerIndex = (bannerIndex + 1) % bannerImages.length;
+                updateBanner();
+            });
+        
+            document.querySelector(".prev").addEventListener("click", () => {
+                bannerIndex = (bannerIndex - 1 + bannerImages.length) % bannerImages.length;
+                updateBanner();
+            });
+        
+            // Scroll to top button
+            const scrollBtn = document.getElementById("scrollToTopBtn");
+            if (scrollBtn) {
+                scrollBtn.addEventListener("click", () => {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                });
+            }
+        
+            // Footer toggle
+            const footerToggle = document.getElementById("footerToggle");
+            const footerExpanded = document.getElementById("footerExpanded");
+            if (footerToggle && footerExpanded) {
+                footerToggle.addEventListener("click", () => {
+                    footerExpanded.classList.toggle("show");
+                });
+            }
+        
+            updateBanner(); // Cập nhật lần đầu
+            applyFilters(); // Khởi tạo ban đầu
+            const updateCartCount = () => {
+        const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+        const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+        const countElement = document.getElementById('cart-count');
+
+        if (countElement) {
+            if (totalQuantity > 0) {
+                countElement.textContent = totalQuantity;
+                countElement.style.display = 'inline-block';
+            } else {
+                countElement.style.display = 'none';
+                }
+            }
+            };
+            updateCartCount();
+        });
+    </script>  
+  </body>
+</html>

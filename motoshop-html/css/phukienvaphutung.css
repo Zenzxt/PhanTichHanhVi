@@ -1,0 +1,188 @@
+/* ======= 1. Banner ======= */
+.banner {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.banner button {
+    display: none !important; 
+}
+
+/* ======= 2. Main Container ======= */
+.product-main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* ======= 3. Filter bar ======= */
+.product-filter-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+.product-filters {
+    margin-top: 30px;               
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid #f6f3f3;
+    padding-bottom: 10px;
+    width: 110%;                    
+    max-width: 100%;                 
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+/* Các button trong filter */
+.product-filters button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+    font-weight: normal;
+    padding: 5px 0;
+    position: relative;
+    text-decoration: none;
+}
+
+.product-filters button i {
+    font-size: 16px;
+}
+
+/* Khi button được chọn */
+.product-filters button.active {
+    color: red;
+    font-weight: bold;
+    background: none;              
+    box-shadow: none;
+}
+
+.product-filters button.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -11px;
+    width: 100%;
+    height: 4px;
+    background-color: red;
+    border-radius: 2px;
+  }
+
+/* ======= 4. Thanh tìm kiếm ======= */
+.accessory-search-bar {
+    max-width: 50%;
+    margin-top: 30px;
+    margin-bottom: 30px ;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .accessory-search-bar input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  .accessory-search-bar button {
+    padding: 8px 12px;
+    background-color: #e60000;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  .accessory-search-bar button:hover {
+    background-color: #ddd;
+  }
+
+/* Section danh sách xe tay ga */
+.phukien-product-list {
+  width: 100%;
+  margin: 0 auto;
+  text-align: left;
+  padding-top: 20px;
+  margin-bottom: 50px;
+}
+  
+  /* Container chứa sản phẩm xe tay ga */
+.phukien-product-container {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+  
+  /* Khung sản phẩm xe tay ga */
+.phukien-product {
+  width: calc(25% - 15px);
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phukien-product-image-wrapper {
+  width: 100%;
+  height: 250px;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 10px;
+  background-color: #fff;
+}
+
+/* Hình ảnh sản phẩm */
+.phukien-product img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+  /* Giá tiền sản phẩm */
+  .phukien-product-price {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+}
+  
+  /* Phân trang */
+  .pagination {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+  }
+  
+  .pagination button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    margin: 0 4px;
+    cursor: pointer;
+  }
+  
+  .pagination button.active {
+    background-color: #333;
+    color: #fff;
+  }
+  

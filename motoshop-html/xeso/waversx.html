@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoShop - Cửa hàng xe máy</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/sanpham.css" />
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+        <div class="logo">
+            <img src="../images/logo.png" alt="MotoShop Logo">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="header-icons">
+          <a href="../html/giohang.html" class="cart-icon"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+          <a href="https://www.youtube.com/c/HondaVi%E1%BB%87tNamOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/HondaVietnam" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/hondavietnam_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Trang Chủ</a></li>
+            <li><a href="../html/gioithieu.html">Giới Thiệu</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Tất Cả Sản Phẩm</a>
+                <div class="dropdown-content">
+                    <a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a>
+                    <a href="../html/xeso.html?category=xe-so">Xe Số</a>
+                    <a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a>
+                    <a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a>
+                </div>
+            </li>
+            <li><a href="../html/sukien.html">Sự Kiện</a></li>
+            <li><a href="../html/tintuc.html">Tin Tức</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="screen-section">
+  <div class="banner-section">
+    <video autoplay muted loop playsinline class="banner-video">
+      <source src="../images/waversx.mp4" type="video/mp4">
+      Trình duyệt của bạn không hỗ trợ video.
+    </video>
+  </div>
+</div>
+
+<main>
+  <!-- Section 1 -->
+<div class="screen-section">
+  <div class="section section-1">
+    <div class="version-selector">
+      <select id="version-select">
+        <option value="tt" selected>Phiên Bản Thể Thao</option>
+        <option value="db">Phiên Bản Đặc Biệt</option>
+        <option value="tc">Phiên Bản Tiêu Chuẩn</option>
+      </select>
+    </div>
+  
+    <div class="section1-content">
+      <div class="product-info-wrapper">
+        <!-- LEFT SIDE -->
+        <div class="info-left">
+          <h3 class="info-title">GIÁ VÀ MÀU SẮC</h3>
+  
+          <div class="color-options" id="color-options">
+            <!-- Color swatches sẽ được render bằng JS -->
+          </div>
+  
+          <div class="price-text">Giá bán lẻ đề xuất</div>
+          <div class="price-value"><strong id="price">25.566.545</strong> <span>VNĐ</span></div>
+
+          <div class="purchase-action">
+            <div class="quantity-control">
+              <span>Số lượng:</span>
+                <button class="qty-btn" id="decrease-btn">−</button>
+                <input type="number" value="1" min="1" class="qty-input" id="quantity" />
+                <button class="qty-btn" id="increase-btn">+</button>
+            </div>
+          
+            <div class="action-buttons">
+              <button class="btn-buy-now">MUA NGAY<br><span class="sub-text">(Giao tận nơi hoặc nhận tại cửa hàng)</span></button>
+              <button class="btn-add-cart"><i class="cart-icon"></i>Thêm vào giỏ</button>
+            </div>
+          </div>
+        </div>
+  
+        <!-- RIGHT SIDE -->
+        <div class="info-right">
+          <div class="viewer-360" id="drag-container">
+            <img id="viewer-image" src="../images/waversx-tt-dodenbac-6.png" alt="360 view" />
+          </div>
+  
+          <div class="viewer-full-360">
+            <img src="../images/360.png" alt="Toàn cảnh 360" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Section 2 -->
+<div class="screen-section">
+  <div class="section section-2">
+    <div class="section-content">
+      <h2>Thông số kỹ thuật</h2>
+      <table class="specs-table">
+        <tbody>
+          <tr><td>Khối lượng bản thân</td><td>98kg</td></tr>
+          <tr><td>Dài x Rộng x Cao</td><td>1922 mm x 709 mm x 1082 mm</td></tr>
+          <tr><td>Khoảng cách trục bánh xe</td><td>1227 mm</td></tr>
+          <tr><td>Độ cao yên</td><td>760mm</td></tr>
+          <tr><td>Khoảng sáng gầm xe</td><td>135mm</td></tr>
+          <tr><td>Dung tích bình xăng</td><td>4,0 L</td></tr>
+          <tr><td>Kích cỡ lốp trước/ sau</td><td>Lốp trước: 70/90 - 17 M/C 38P<br>Lốp sau: 80/90 - 17 M/C 50P</td></tr>
+          <tr><td>Phuộc trước</td><td>Ống lồng, giảm chấn thủy lực</td></tr>
+          <tr><td>Phuộc sau</td><td>Lò xo trụ, giảm chấn thủy lực</td></tr>
+          <tr><td>Loại động cơ</td><td>Xăng, 4 kỳ, 1 xilanh, làm mát bằng không khí</td></tr>
+          <tr><td>Công suất tối đa</td><td>6,46 kW / 7.500 vòng/phút</td></tr>
+          <tr><td>Dung tích nhớt máy</td><td>0,8 lít khi thay nhớt, 1,0 lít khi rã máy</td></tr>
+          <tr><td>Mức tiêu thụ nhiên liệu</td><td>1,56 L/100 km</td></tr>
+          <tr><td>Hộp số</td><td>Cơ khí, 4 số tròn</td></tr>
+          <tr><td>Hệ thống khởi động</td><td>Đạp chân/Điện</td></tr>
+          <tr><td>Moment cực đại</td><td>8,70 Nm/6.000 vòng/phút</td></tr>
+          <tr><td>Dung tích xy-lanh</td><td>109,2 cm3</td></tr>
+          <tr><td>Đường kính x Hành trình pít tông</td><td>50,00 x 55,60 mm</td></tr>
+          <tr><td>Tỷ số nén</td><td>9,3 : 1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Section 3 -->
+<div class="screen-section">
+  <div class="section section-3">
+    <div class="section-content">
+      <div id="suggested-accessories"></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<!-- Footer Component -->
+<div class="footer-section-wrapper screen-section">
+  <div class="footer-section">
+    <footer class="footer-container">
+      <div class="footer-toggle" id="footerToggle">
+        <span class="arrow-icon">︿</span>
+      </div>
+    
+      <div class="footer-expanded" id="footerExpanded">
+          <div class="footer-content">
+            <div class="footer-logo-section">
+              <img src="../images/logo.png" alt="Honda Logo" class="footer-logo" />
+              <div class="footer-info">
+                <p><strong>Công ty Honda Việt Nam</strong></p>
+                <p><strong>Số GCNĐKDN:</strong> 2500150543</p>
+                <p><strong>Đăng ký lần đầu:</strong> Ngày 26/6/2008</p>
+                <p><strong>Đăng ký thay đổi lần thứ 14:</strong> Ngày 03/4/2023.</p>
+                <p><strong>Cơ quan cấp:</strong> Phòng Đăng ký kinh doanh - Sở Kế hoạch và Đầu tư Vĩnh Phúc</p>
+                <p><strong>Địa chỉ:</strong> Phường Phúc Thắng, Thành Phố Phúc Yên, Tỉnh Vĩnh Phúc, Việt Nam</p>
+                <p>Email: <a href="mailto:cr@honda.com.vn">cr@honda.com.vn</a></p>
+                <p>Hotline: <strong class="hotline">1800 8001</strong> (Miễn phí cho tất cả thuê bao)</p>
+                <div class="footer-support-img">
+                  <img src="../images/bocongthuong.webp" alt="Bộ Công Thương">
+              </div>
+              </div>
+            </div>
+      
+            <div class="footer-links">
+              <div class="link-group">
+              <h4>Xe máy</h4>
+              <ul>
+                  <li><a href="../html/xetayga.html?category=xe-ga">Xe Tay Ga</a></li>
+                  <li><a href="../html/xeso.html?category=xe-so">Xe Số</a></li>
+                  <li><a href="../html/xecontay.html?category=xe-con">Xe Côn Tay</a></li>
+                  <li><a href="../html/sukien.html">Sự kiện</a></li>
+                  <li><a href="../html/phukienvaphutung.html">Phụ Tùng & Phụ Kiện</a></li>
+                  <li><a href="../html/tintuc.html">Tin tức</a></li>
+              </ul>
+              </div>
+              <div class="link-group">
+                  <h4>Hỗ trợ thanh toán</h4>
+                  <div class="payment-icons">
+                      <img src="../images/mastercard.png" alt="MasterCard">
+                      <img src="../images/zalopay.png" alt="ZaloPay">
+                      <img src="../images/vnpay.png" alt="VNPay">
+                      <img src="../images/momo.png" alt="Momo">
+                      <img src="../images/napas.png" alt="Napas">
+                  </div>
+              </div>
+            </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <span>© 2025. Copyright by Honda VietNam</span>
+      </div>
+    </footer>
+  </div>
+</div>
+  <button id="scrollToTopBtn" title="Lên đầu trang">&#x25B2;</button> <!-- ▲ -->
+
+  <script>
+    
+    async function loadRecommendations(productName) {
+      const response = await fetch('../App/App/product_recommendations.json');
+      const data = await response.json();
+
+      const container = document.getElementById('suggested-accessories');
+      container.innerHTML = '';
+
+      if (data[productName]) {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'recommendation-wrapper';
+
+        const title = document.createElement('h3');
+        title.className = 'recommendation-title';
+        title.textContent = 'Các sản phẩm có liên quan, được mua kèm';
+
+        const list = document.createElement('div');
+        list.className = 'recommendation-list';
+
+        data[productName].forEach(rec => {
+          rec.recommend.forEach(name => {
+            const imagePath = findProductImage(name); 
+
+            const item = document.createElement('div');
+            item.className = 'recommendation-item';
+            item.innerHTML = `
+              <img src="${imagePath}" alt="${name}">
+              <div class="recommendation-item-name">${name}</div>
+            `;
+            list.appendChild(item);
+          });
+        });
+
+        wrapper.appendChild(title);
+        wrapper.appendChild(list);
+        container.appendChild(wrapper);
+      } else {
+        const sectionWrapper = document.querySelector('.screen-section .section-3')?.parentElement;
+        if (sectionWrapper) sectionWrapper.style.display = 'none';
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const viewerImg = document.getElementById("viewer-image");
+    const priceEl = document.getElementById("price");
+    const colorOptionsContainer = document.getElementById("color-options");
+    const versionSelect = document.getElementById("version-select");
+
+    const totalFrames = 8;
+    let currentFrame = 6;
+    let currentColor = "dodenbac";
+    let currentVersion = "tt";
+
+    // Dữ liệu phiên bản
+    const versionData = {
+      tt: {
+        price: "25.566.545",
+        colors: {
+          dodenbac: { label: "Đỏ Đen Bạc", color1: "#f40606", color2: "#000000", isStaticImage: false },
+          trangdenbac: { label: "Trắng Đen Bạc", color1: "#ffffff", color2: "#000000", isStaticImage: false },
+          xanhdenbac: { label: "Xanh Đen Bạc", color1: "#1503b5", color2: "#000000", isStaticImage: false },
+        }
+      },
+      db: {
+        price: "23.602.909",
+        colors: {
+          denbac: { label: "Đen Bạc", color1: "#000000", color2: "#ccc", isStaticImage: false },
+        }
+      },
+      tc: {
+        price: "18.900.000",
+        colors: {
+          doden: { label: "Đỏ Đen", color1: "#f40606", color2: "#000000", isStaticImage: false },
+          den: { label: "Đen", color1: "#000000", color2: "#000000", isStaticImage: true },
+        }
+      }
+    };
+
+    function updateViewerImage(color, frame = currentFrame) {
+      const colorData = versionData[currentVersion].colors[color];
+      const prefix = `waversx-${currentVersion}-${color}`;
+      const isStatic = colorData.isStaticImage;
+
+      if (isStatic) {
+        viewerImg.src = `../images/${prefix}-6.png`
+        document.querySelector(".viewer-full-360").style.display = "none";
+        viewerImg.classList.remove("interactive");
+      } else {
+        viewerImg.src = `../images/${prefix}-${frame}.png`;
+        document.querySelector(".viewer-full-360").style.display = "block";
+        viewerImg.classList.add("interactive");
+      }
+    }
+
+    function renderColorOptions(versionKey) {
+      colorOptionsContainer.innerHTML = "";
+      const colors = versionData[versionKey].colors;
+
+      Object.entries(colors).forEach(([key, data], idx) => {
+        const div = document.createElement("div");
+        div.className = `color-choice${idx === 0 ? " selected" : ""}`;
+        div.dataset.color = key;
+        div.style.setProperty("--color1", data.color1);
+        div.style.setProperty("--color2", data.color2);
+        div.innerHTML = `
+          <div class="color-swatch"></div>
+          <div class="color-label">${data.label}</div>
+        `;
+        colorOptionsContainer.appendChild(div);
+      });
+
+      // Gán màu và ảnh mặc định
+      currentColor = Object.keys(colors)[0];
+      currentFrame = 6;
+      updateViewerImage(currentColor);
+      setupColorClickEvents();
+    }
+
+    function setupColorClickEvents() {
+      document.querySelectorAll(".color-choice").forEach(choice => {
+        choice.addEventListener("click", () => {
+          const selectedColor = choice.dataset.color;
+          if (selectedColor === currentColor) return;
+
+          document.querySelectorAll(".color-choice").forEach(c => c.classList.remove("selected"));
+          choice.classList.add("selected");
+
+          currentColor = selectedColor;
+          currentFrame = 6;
+          updateViewerImage(currentColor);
+        });
+      });
+    }
+
+    // Khi đổi phiên bản
+    versionSelect.addEventListener("change", () => {
+      currentVersion = versionSelect.value;
+      const data = versionData[currentVersion];
+      priceEl.textContent = data.price;
+      renderColorOptions(currentVersion);
+    });
+
+    // Kéo xoay ảnh
+    let isDragging = false;
+    let startX = 0;
+
+    const dragContainer = document.getElementById("drag-container");
+
+    dragContainer.addEventListener("mousedown", (e) => {
+      const isStatic = versionData[currentVersion].isStaticImage;
+      if (isStatic) return; 
+
+      isDragging = true;
+      startX = e.clientX;
+      viewerImg.classList.add("grabbing");
+    });
+
+    window.addEventListener("mouseup", () => {
+      isDragging = false;
+      viewerImg.classList.remove("grabbing");
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!isDragging) return;
+
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 10) {
+        const direction = dx > 0 ? -1 : 1;
+        currentFrame = (currentFrame + direction + totalFrames) % totalFrames;
+        updateViewerImage(currentColor, currentFrame);
+        startX = e.clientX;
+      }
+    });
+
+    // Khởi tạo ban đầu
+    renderColorOptions("tt");
+    // Hàm cập nhật bảng thông số kỹ thuật
+    function updateSpecsTable(version) {
+      const table160i = document.querySelector(".specs-table"); 
+      const table125i = document.getElementById("specs-125i");
+
+      if (version.startsWith("160i")) {
+        table160i.style.display = "table";
+        table125i.style.display = "none";
+      } else if (version.startsWith("125i")) {
+        table160i.style.display = "none";
+        table125i.style.display = "table";
+      }
+    }
+
+    // Gọi khi có thay đổi phiên bản
+    versionSelect.addEventListener("change", (e) => {
+      const selectedVersion = e.target.value;
+      currentVersion = selectedVersion;
+
+      renderColorOptions(selectedVersion);
+      priceEl.textContent = versionData[selectedVersion].price;
+
+      // Hiển thị bảng thông số kỹ thuật đúng theo phiên bản
+      const table160i = document.querySelector(".specs-table:not(#specs-125i)");
+      const table125i = document.getElementById("specs-125i");
+
+      if (selectedVersion.startsWith("125i")) {
+        table160i.style.display = "none";
+        table125i.style.display = "table";
+      } else {
+        table160i.style.display = "table";
+        table125i.style.display = "none";
+      }
+    });
+      // Scroll to top button
+      const scrollBtn = document.getElementById("scrollToTopBtn");
+      if (scrollBtn) {
+        scrollBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+  
+      // Footer toggle
+      const footerWrapper = document.querySelector('.footer-section-wrapper');
+      const footerToggle = document.getElementById('footerToggle');
+      const footerExpanded = document.getElementById('footerExpanded');
+
+      footerToggle.addEventListener('click', () => {
+        footerExpanded.classList.toggle('show');
+        footerWrapper.classList.toggle('expanded');
+
+        // Thay đổi icon mũi tên
+        const arrowIcon = footerToggle.querySelector('.arrow-icon');
+        if (footerExpanded.classList.contains('show')) {
+          arrowIcon.textContent = '﹀';  // mũi tên xuống
+        } else {
+          arrowIcon.textContent = '︿';  // mũi tên lên
+        }
+      });
+      loadRecommendations("Wave RSX");
+
+      const qtyInput = document.getElementById("quantity");
+      const increaseBtn = document.getElementById("increase-btn");
+      const decreaseBtn = document.getElementById("decrease-btn");
+
+      increaseBtn.addEventListener("click", () => {
+        qtyInput.value = parseInt(qtyInput.value) + 1;
+      });
+
+      decreaseBtn.addEventListener("click", () => {
+        const current = parseInt(qtyInput.value);
+        if (current > 1) qtyInput.value = current - 1;
+      });
+
+      document.querySelector(".btn-add-cart").addEventListener("click", () => {
+        const version = currentVersion;
+        const color = currentColor;
+        const quantity = parseInt(document.getElementById("quantity").value, 10);
+        const price = versionData[version].price;
+        const name = document.querySelector("#version-select option:checked").textContent;
+        const image = viewerImg.src;
+
+        // Tạo đối tượng sản phẩm
+        const product = {
+          name: `${name} - ${versionData[version].colors[color].label}`,
+          version: version,
+          color: color,
+          quantity: quantity,
+          unitPrice: price,
+          image: image,
+          totalPrice: quantity * parseInt(price.replace(/\D/g, ""), 10),
+        };
+
+        // Lưu vào localStorage (danh sách giỏ hàng)
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        cart.push(product);
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        // Chuyển sang trang giỏ hàng
+        window.location.href = "../html/giohang.html"; 
+      });
+
+      document.querySelector(".btn-buy-now").addEventListener("click", () => {
+        const version = currentVersion;
+        const color = currentColor;
+        const quantity = parseInt(document.getElementById("quantity").value, 10);
+        const price = versionData[version].price;
+        const name = document.querySelector("#version-select option:checked").textContent;
+        const image = viewerImg.src;
+
+        // Tạo đối tượng sản phẩm
+        const product = {
+          name: `${name} - ${versionData[version].colors[color].label}`,
+          version: version,
+          color: color,
+          quantity: quantity,
+          unitPrice: price,
+          image: image,
+          totalPrice: quantity * parseInt(price.replace(/\D/g, ""), 10),
+        };
+
+        // Lưu vào localStorage (danh sách giỏ hàng)
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        cart.push(product);
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        // Chuyển sang trang thanhtoan
+        window.location.href = "../html/thanhtoan.html";
+      });
+      const updateCartCount = () => {
+      const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+      const totalQuantity = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+      const countElement = document.getElementById('cart-count');
+
+      if (countElement) {
+          if (totalQuantity > 0) {
+              countElement.textContent = totalQuantity;
+              countElement.style.display = 'inline-block';
+          } else {
+              countElement.style.display = 'none';
+            }
+          }
+        };
+        updateCartCount();
+      });
+    </script>  
+  </body>
+</html>
